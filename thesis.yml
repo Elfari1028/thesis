@@ -6,11 +6,142 @@ bruegge2004object:
     - Dutoit, Allen H
   date: 2009
   publisher: Prentice Hall
-
-mustermann2020design:
-  type: thesis
-  title: "Design and Implementation of a Scalable Microservice Architecture"
-  author: Max Mustermann
-  genre: Master Thesis
-  publisher: Technical University of Munich
-  date: 2020 
+artemisSystem:
+  type: article
+  title: "ArTEMiS: An Automatic Assessment Management System for Interactive Learning"
+  author:
+    - Krusche, Stephan
+    - Seitz, Andreas
+  date: 2018
+  page-range: 284-289
+  url: https://doi.org/10.1145/3159450.3159602
+  serial-number:
+    doi: 10.1145/3159450.3159602
+    isbn: "9781450351034"
+  abstract: The increasing number of students in computer science courses leads to high efforts in manual assessment of exercises. Existing assessment systems are not designed for exercises with immediate feedback in large classes. In this paper, we present an AuTomated assEssment Management System for interactive learning.ArTEMiS assesses solutions to programming exercises automatically and provides instant feedback so that students can iteratively solve the exercise. It is open source and highly scalable based on version control, regression testing and continuous integration. ArTEMiS offers an online code editor with interactive exercise instructions, is programming language independent and applicable to a variety of computer science courses. By using it, students gain experiences in version control, dependency management and continuous integration.We used ArTEMiS in 3 university and 1 online courses and report about our experiences. We figured out that ArTEMiS is suitable for beginners, helps students to realize their progress and to gradually improve their solutions. It reduces the effort of instructors and enhances the learning experience of students.
+  parent:
+    type: periodical
+    publisher:
+      name: Association for Computing Machinery
+      location: Baltimore, Maryland, USA
+    parent:
+      type: periodical
+      title: SIGCSE '18
+realTimeCollaboration:
+  type: chapter
+  title: Synchronous and Asynchronous Collaborative Writing
+  author:
+    - Castelló, Montserrat
+    - Kruse, Otto
+    - Rapp, Christian
+    - Sharples, Mike
+  date: 2023
+  editor:
+    - Kruse, Otto
+    - Rapp, Christian
+    - Anson, Chris M.
+    - Benetos, Kalliopi
+    - Cotos, Elena
+    - Devitt, Ann
+    - Shibani, Antonette
+  page-range: 121-139
+  url: https://doi.org/10.1007/978-3-031-36033-6_8
+  serial-number:
+    doi: 10.1007/978-3-031-36033-6_8
+    isbn: 978-3-031-36033-6
+  abstract: Collaborative writing has been greatly stimulated by digital technologies, particularly by word processors that have made it easy for co-authors to exchange and edit texts and also led to the development of many experimental tools for collaborative, synchronous writing. When the world wide web was established, the arrival of wikis was hailed with great enthusiasm as an opportunity for joint knowledge creation and publishing. Later, cloud-based computer systems provided another powerful access to collaborative text production. The breakthrough for synchronous collaborative writing was the release of Google Docs in 2006, a browser-based word processor offering full rights to up to a hundred users for synchronous access to a virtual writing space. Next to its easy accessibility, it was the free offer of Google Docs that opened this new chapter of writing technology to a broader audience. When Microsoft and Apple followed with their own online versions, collaborative writing became an established standard of text production. In this chapter, we trace back what collaboration through writing means and then look at the new opportunities and affordances of collaborative writing software. Finally, we briefly recount the impact of early technologies before we settle on the current generation of collaborative writing tools.
+  parent:
+    type: book
+    title: "Digital Writing Technologies in Higher Education : Theory, Research, and Practice"
+    publisher:
+      name: Springer International Publishing
+      location: Cham
+peerAssessmentImpact:
+  type: article
+  title: "The impact of peer assessment on academic performance: a meta-analysis of control group studies"
+  author:
+    - Double, Keith S
+    - McGrane, J-Ann
+    - Hopfenbeck, Therese N
+  date: 2020
+  page-range: 613-634
+  url: https://doi.org/10.1007/s10648-019-09510-3
+  parent:
+    type: periodical
+    title: Educational Psychology Review
+    publisher: Springer
+    issue: 2
+    volume: 32
+aiAssistedReview:
+  type: article
+  title: Explainable AI for Data-Driven Feedback and Intelligent Action Recommendations to Support Students Self-Regulation
+  author:
+    - Afzaal, Muhammad
+    - Nouri, Jalal
+    - Zia, Aayesha
+    - Papapetrou, Panagiotis
+    - Fors, Uno
+    - Wu, Yongchao
+    - Li, Xiu
+    - Weegar, Rebecka
+  date: 2021
+  url: https://doi.org/10.3389/frai.2021.723447
+  serial-number:
+    doi: 10.3389/frai.2021.723447
+    issn: 2624-8212
+  abstract: Formative feedback has long been recognised as an effective tool for student learning, and researchers have investigated the subject for decades. However, the actual implementation of formative feedback practices is associated with significant challenges because it is highly time-consuming for teachers to analyse students’ behaviours and to formulate and deliver effective feedback and action recommendations to support students’ regulation of learning. This paper proposes a novel approach that employs learning analytics techniques combined with explainable machine learning to provide automatic and intelligent feedback and action recommendations that support student’s self-regulation in a data-driven manner, aiming to improve their performance in courses. Prior studies within the field of learning analytics have predicted students’ performance and have used the prediction status as feedback without explaining the reasons behind the prediction. Our proposed method, which has been developed based on LMS data from a university course, extends this approach by explaining the root causes of the predictions and by automatically providing data-driven intelligent recommendations for action. Based on the proposed explainable machine learning-based approach, a dashboard that provides data-driven feedback and intelligent course action recommendations to students is developed, tested and evaluated. Based on such an evaluation, we identify and discuss the utility and limitations of the developed dashboard. According to the findings of the conducted evaluation, the dashboard improved students’ learning outcomes, assisted them in self-regulation and had a positive effect on their motivation.
+  parent:
+    type: periodical
+    title: Frontiers in Artificial Intelligence
+humanAiCollaboration:
+  type: article
+  title: "A systematic review of AI-powered collaborative learning in higher education: Trends and outcomes from the last decade"
+  author: Kővári, Attila
+  date: 2025
+  page-range: "101335"
+  url: https://doi.org/10.1016/j.ssaho.2025.101335
+  serial-number:
+    doi: 10.1016/j.ssaho.2025.101335
+    issn: 2590-2911
+  parent:
+    type: periodical
+    title: Social Sciences & Humanities Open
+    publisher: Elsevier BV
+    volume: 11
+versionControlEducation:
+  type: article
+  title: Distributed Version Control for Curricular Content Management
+  author:
+    - Mandala, Srikesh
+    - Gary, Kevin A.
+  date: 2013
+  page-range: 802-804
+  url: https://doi.org/10.1109/FIE.2013.6684936
+  serial-number:
+    doi: 10.1109/FIE.2013.6684936
+  parent:
+    type: proceedings
+    title: 2013 IEEE Frontiers in Education Conference (FIE)
+pyrisFramework:
+  type: article
+  title: "Iris: An AI-Driven Virtual Tutor for Computer Science Education"
+  author:
+    - Bassner, Patrick
+    - Frankford, Eduard
+    - Krusche, Stephan
+  date: 2024
+  page-range: 394-400
+  url: https://doi.org/10.1145/3649217.3653543
+  serial-number:
+    doi: 10.1145/3649217.3653543
+    isbn: "9798400706004"
+  abstract: Integrating AI-driven tools in higher education is an emerging area with transformative potential. This paper introduces Iris, a chat-based virtual tutor integrated into the interactive learning platform Artemis that offers personalized, context-aware assistance in large-scale educational settings. Iris supports computer science students by guiding them through programming exercises and is designed to act as a tutor in a didactically meaningful way. Its calibrated assistance avoids revealing complete solutions, offering subtle hints or counter-questions to foster independent problem-solving skills. For each question, it issues multiple prompts in a Chain-of-Thought to GPT-3.5-Turbo. The prompts include a tutor role description and examples of meaningful answers through few-shot learning. Iris employs contextual awareness by accessing the problem statement, student code, and automated feedback to provide tailored advice. An empirical evaluation shows that students perceive Iris as effective because it understands their questions, provides relevant support, and contributes to the learning process. While students consider Iris a valuable tool for programming exercises and homework, they also feel confident solving programming tasks in computer-based exams without Iris. The findings underscore students' appreciation for Iris' immediate and personalized support, though students predominantly view it as a complement to, rather than a replacement for, human tutors. Nevertheless, Iris creates a space for students to ask questions without being judged by others.
+  parent:
+    type: proceedings
+    title: Proceedings of the 2024 on Innovation and Technology in Computer Science Education V. 1
+    publisher:
+      name: Association for Computing Machinery
+      location: Milan, Italy
+    parent:
+      type: proceedings
+      title: ITiCSE 2024
