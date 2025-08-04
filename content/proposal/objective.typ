@@ -17,6 +17,28 @@ The main objectives of this work are:
 3. Develop an AI-assisted review mode for structured feedback.
 4. Establish a human-in-the-loop process for refining AI feedback.
 
+#include "../../figures/collaborative_system_architecture.typ"
+
+The proposed architecture of the system, depicted in
+@fig:collaborative_architecture, is designed to be modular and integrated
+directly into the existing Artemis platform. Each component is responsible for a
+core objective of this thesis, working together to create a cohesive and
+powerful environment for exercise creation. Inside Artimes Application Client,
+two main relevant components are the Exercise Create/Edit Page and the Exercise
+Version Difference View. Exercise Create/Edit Page is the main component for
+creating and editing exercises, and is to be integrated with "Draft
+Synchronization" interface to provide live collaboration functionality. Exercise
+Version Difference View is the component for viewing and comparing different
+versions of an exercise, and its related reviews, with also the ability to
+rollback the exercise to a previous version. Within Artemis Application Server
+Application layer, four main components are responsible for the processes. A
+Real-Time synchronization module will be responsible for synchronization of
+exercise drafts. Exising Exercise Managment Services will be extended to support
+exercise version control. Exercise Version Service will be responsible for
+creating and maintaining exercise versions, and Exercise Review Service will be
+responsible for creating and maintaining exercise reviews, and integration with
+AI Review Service.
+
 == Implement real-time synchronization for collaborative exercise creation
 
 The primary goal of this objective is to create a fluid and intuitive
@@ -33,14 +55,6 @@ teamwork effortless by showing who is currently editing, highlighting recent
 changes, and ensuring that the exercise content remains consistent for all
 users. The ultimate aim is to transform exercise creation from a siloed task
 into a truly collaborative and efficient process.
-
-#include "../../figures/collaborative_system_architecture.typ"
-
-The system's architecture, depicted in @fig:collaborative_architecture, is
-designed to be modular and integrated directly into the existing Artemis
-platform. Each component is responsible for a core objective of this thesis,
-working together to create a cohesive and powerful environment for exercise
-creation.
 
 == Implement comprehensive versioning support for programming exercises
 
@@ -74,9 +88,15 @@ AI assistance, this system aims to streamline the review process, reduce the
 manual effort required for quality control, and ultimately produce
 higher-quality learning materials.
 
-The workflow for this AI-assisted review process, detailed in
-@fig:review_workflow, illustrates how human expertise and AI feedback are
-integrated to ensure a robust and efficient quality assurance cycle.
+The sequence diagram @fig:review_workflow depicts the main workflow of the
+AI-assisted review. Instructor or teaching assistant can update the exercise,
+and the system will trigger the AI review process. The AI Review Service will
+generate a review and comments, and the instructor can provide feedback on the
+review. Feedback can take on different forms, such as follow-up comments from
+Intructor or teaching assisants, or resolving the AI's reviews comments. AI
+Review Service could respond to the feedback, while optionally memorizing the
+feedback to improve its performance. The process can repeated until the exercise
+is finalized.
 
 #include "../../figures/review_workflow.typ"
 

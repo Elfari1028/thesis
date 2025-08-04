@@ -1,0 +1,649 @@
+{
+  "id": "2ba887ef-8ba7-4b3f-9f78-470b1d44534a",
+  "title": "Component Diagram",
+  "model": {
+    "version": "3.0.0",
+    "type": "ComponentDiagram",
+    "size": { "width": 1840, "height": 1040 },
+    "interactive": { "elements": {}, "relationships": {} },
+    "elements": {
+      "1b3172f9-e4ef-4ebc-af5e-868e0f49b260": {
+        "id": "1b3172f9-e4ef-4ebc-af5e-868e0f49b260",
+        "name": "Core Services",
+        "type": "Subsystem",
+        "owner": null,
+        "bounds": { "x": -500, "y": -500, "width": 650, "height": 700 },
+        "stereotype": "subsystem",
+        "displayStereotype": true
+      },
+      "4a0383a9-2a98-4bc2-aed3-b7239c727b02": {
+        "id": "4a0383a9-2a98-4bc2-aed3-b7239c727b02",
+        "name": "Exercise Managment Services",
+        "type": "Component",
+        "owner": "1b3172f9-e4ef-4ebc-af5e-868e0f49b260",
+        "bounds": { "x": -160, "y": -340, "width": 290, "height": 100 },
+        "displayStereotype": true
+      },
+      "11796eaa-dd1f-4c0e-8ad1-1c4c772a91cd": {
+        "id": "11796eaa-dd1f-4c0e-8ad1-1c4c772a91cd",
+        "name": "Exercise Version Service",
+        "type": "Component",
+        "owner": "1b3172f9-e4ef-4ebc-af5e-868e0f49b260",
+        "bounds": { "x": -160, "y": -180, "width": 290, "height": 100 },
+        "displayStereotype": true
+      },
+      "1b737fc7-4cbd-47f6-86e3-694672587d9d": {
+        "id": "1b737fc7-4cbd-47f6-86e3-694672587d9d",
+        "name": "Exercise Review Service",
+        "type": "Component",
+        "owner": "1b3172f9-e4ef-4ebc-af5e-868e0f49b260",
+        "bounds": { "x": -160, "y": -30, "width": 290, "height": 100 },
+        "displayStereotype": true
+      },
+      "4ab5a5f1-cf2b-4a86-b9c8-abbc89d7eec1": {
+        "id": "4ab5a5f1-cf2b-4a86-b9c8-abbc89d7eec1",
+        "name": "Real-Time Synchronization Module",
+        "type": "Component",
+        "owner": "1b3172f9-e4ef-4ebc-af5e-868e0f49b260",
+        "bounds": { "x": -160, "y": -450, "width": 290, "height": 100 },
+        "displayStereotype": true
+      },
+      "66617b6e-5974-4509-9dda-f42bcc70b645": {
+        "id": "66617b6e-5974-4509-9dda-f42bcc70b645",
+        "name": "Update Exercise",
+        "type": "ComponentInterface",
+        "owner": "1b3172f9-e4ef-4ebc-af5e-868e0f49b260",
+        "bounds": { "x": -440, "y": -240, "width": 20, "height": 20 }
+      },
+      "7f2a21fe-c3e5-40ed-81f2-40d4c5bd9194": {
+        "id": "7f2a21fe-c3e5-40ed-81f2-40d4c5bd9194",
+        "name": "Create Exercise",
+        "type": "ComponentInterface",
+        "owner": "1b3172f9-e4ef-4ebc-af5e-868e0f49b260",
+        "bounds": { "x": -440, "y": -300, "width": 20, "height": 20 }
+      },
+      "75f34cae-0947-4bf7-ba35-b5d3b12bfbdd": {
+        "id": "75f34cae-0947-4bf7-ba35-b5d3b12bfbdd",
+        "name": "List versions and content",
+        "type": "ComponentInterface",
+        "owner": "1b3172f9-e4ef-4ebc-af5e-868e0f49b260",
+        "bounds": { "x": -460, "y": -140, "width": 20, "height": 20 }
+      },
+      "d37482ec-f76d-4665-a31c-966b38159d80": {
+        "id": "d37482ec-f76d-4665-a31c-966b38159d80",
+        "name": "Editing Draft Synchronization",
+        "type": "ComponentInterface",
+        "owner": "1b3172f9-e4ef-4ebc-af5e-868e0f49b260",
+        "bounds": { "x": -480, "y": -410, "width": 20, "height": 20 }
+      },
+      "955d14bd-a5b4-44fa-86b3-73885e1f7095": {
+        "id": "955d14bd-a5b4-44fa-86b3-73885e1f7095",
+        "name": "Create version",
+        "type": "ComponentInterface",
+        "owner": "1b3172f9-e4ef-4ebc-af5e-868e0f49b260",
+        "bounds": { "x": -270, "y": -220, "width": 20, "height": 20 }
+      },
+      "01eba3b9-8cfa-4cd6-8b52-6992c6f9ea83": {
+        "id": "01eba3b9-8cfa-4cd6-8b52-6992c6f9ea83",
+        "name": "Create Review",
+        "type": "ComponentInterface",
+        "owner": "1b3172f9-e4ef-4ebc-af5e-868e0f49b260",
+        "bounds": { "x": -300, "y": 110, "width": 20, "height": 20 }
+      },
+      "67a7cd65-168f-4feb-b308-f830a198f793": {
+        "id": "67a7cd65-168f-4feb-b308-f830a198f793",
+        "name": "Show Reviews",
+        "type": "ComponentInterface",
+        "owner": "1b3172f9-e4ef-4ebc-af5e-868e0f49b260",
+        "bounds": { "x": -470, "y": 10, "width": 20, "height": 20 }
+      },
+      "72d5dae6-56fc-442e-9342-9b87fbec7e25": {
+        "id": "72d5dae6-56fc-442e-9342-9b87fbec7e25",
+        "name": "AI Service",
+        "type": "Subsystem",
+        "owner": null,
+        "bounds": { "x": 200, "y": -20, "width": 350, "height": 220 },
+        "stereotype": "subsystem",
+        "displayStereotype": true
+      },
+      "eb21c56d-9ff0-40e2-8a39-af266051ec06": {
+        "id": "eb21c56d-9ff0-40e2-8a39-af266051ec06",
+        "name": "AI Reviewer",
+        "type": "Component",
+        "owner": "72d5dae6-56fc-442e-9342-9b87fbec7e25",
+        "bounds": { "x": 380, "y": 50, "width": 160, "height": 100 },
+        "displayStereotype": true
+      },
+      "2221b401-7430-4a1c-8248-66378bac791a": {
+        "id": "2221b401-7430-4a1c-8248-66378bac791a",
+        "name": "Request Review",
+        "type": "ComponentInterface",
+        "owner": "72d5dae6-56fc-442e-9342-9b87fbec7e25",
+        "bounds": { "x": 220, "y": 90, "width": 20, "height": 20 }
+      },
+      "5cb5a46d-af41-462f-b46f-027ae12ec6f7": {
+        "id": "5cb5a46d-af41-462f-b46f-027ae12ec6f7",
+        "name": "Artemis Web Client",
+        "type": "Subsystem",
+        "owner": null,
+        "bounds": { "x": -900, "y": -500, "width": 350, "height": 700 },
+        "stereotype": "subsystem",
+        "displayStereotype": true
+      },
+      "9e908eae-41f7-49e8-8325-1721105a2700": {
+        "id": "9e908eae-41f7-49e8-8325-1721105a2700",
+        "name": "Exercise Creation/Edit Page",
+        "type": "Component",
+        "owner": "5cb5a46d-af41-462f-b46f-027ae12ec6f7",
+        "bounds": { "x": -880, "y": -450, "width": 290, "height": 100 },
+        "displayStereotype": true
+      },
+      "8121c871-2cac-438c-91c1-19fb6ec9cf57": {
+        "id": "8121c871-2cac-438c-91c1-19fb6ec9cf57",
+        "name": "Exercise Version Difference View",
+        "type": "Component",
+        "owner": "5cb5a46d-af41-462f-b46f-027ae12ec6f7",
+        "bounds": { "x": -880, "y": -100, "width": 290, "height": 100 },
+        "displayStereotype": true
+      },
+      "ed10a68c-d55f-4a85-a8ae-f3a33a671041": {
+        "id": "ed10a68c-d55f-4a85-a8ae-f3a33a671041",
+        "name": "Rollback using a version",
+        "type": "ColorLegend",
+        "owner": "5cb5a46d-af41-462f-b46f-027ae12ec6f7",
+        "bounds": { "x": -740, "y": -220, "width": 160, "height": 50 }
+      },
+      "0f042267-e56c-4f5e-969c-573ca91e6e2c": {
+        "id": "0f042267-e56c-4f5e-969c-573ca91e6e2c",
+        "name": "Data Repository",
+        "type": "Subsystem",
+        "owner": null,
+        "bounds": { "x": 200, "y": -500, "width": 350, "height": 460 },
+        "stereotype": "subsystem",
+        "displayStereotype": true
+      },
+      "0498ee79-26f0-4cdb-b2d8-54e92be365a1": {
+        "id": "0498ee79-26f0-4cdb-b2d8-54e92be365a1",
+        "name": "Data Tables",
+        "type": "Component",
+        "owner": "0f042267-e56c-4f5e-969c-573ca91e6e2c",
+        "bounds": { "x": 330, "y": -430, "width": 160, "height": 100 },
+        "displayStereotype": true
+      },
+      "24c8be2f-6e21-404b-87d0-13e95ba4b1bd": {
+        "id": "24c8be2f-6e21-404b-87d0-13e95ba4b1bd",
+        "name": "CRUD Operations",
+        "type": "ComponentInterface",
+        "owner": "0f042267-e56c-4f5e-969c-573ca91e6e2c",
+        "bounds": { "x": 260, "y": -300, "width": 20, "height": 20 }
+      }
+    },
+    "relationships": {
+      "96b54380-be3d-4aff-bc04-fa20a0a35319": {
+        "id": "96b54380-be3d-4aff-bc04-fa20a0a35319",
+        "name": "",
+        "type": "ComponentInterfaceRequired",
+        "owner": null,
+        "bounds": { "x": -735, "y": -350, "width": 309, "height": 74 },
+        "path": [
+          { "x": 0, "y": 0 },
+          { "x": 0, "y": 60 },
+          { "x": 295, "y": 60 }
+        ],
+        "source": {
+          "direction": "Down",
+          "element": "9e908eae-41f7-49e8-8325-1721105a2700"
+        },
+        "target": {
+          "direction": "Left",
+          "element": "7f2a21fe-c3e5-40ed-81f2-40d4c5bd9194"
+        },
+        "isManuallyLayouted": false
+      },
+      "83f1c139-15ff-4f52-a7eb-e96fe9ce14bd": {
+        "id": "83f1c139-15ff-4f52-a7eb-e96fe9ce14bd",
+        "name": "",
+        "type": "ComponentInterfaceProvided",
+        "owner": null,
+        "bounds": { "x": -420, "y": -290, "width": 260, "height": 1 },
+        "path": [
+          { "x": 0, "y": 0 },
+          { "x": 260, "y": 0 }
+        ],
+        "source": {
+          "direction": "Right",
+          "element": "7f2a21fe-c3e5-40ed-81f2-40d4c5bd9194"
+        },
+        "target": {
+          "direction": "Left",
+          "element": "4a0383a9-2a98-4bc2-aed3-b7239c727b02"
+        },
+        "isManuallyLayouted": false
+      },
+      "23b0f3cf-344c-4016-a4b0-96c4a1d2483b": {
+        "id": "23b0f3cf-344c-4016-a4b0-96c4a1d2483b",
+        "name": "",
+        "type": "ComponentInterfaceProvided",
+        "owner": null,
+        "bounds": { "x": -420, "y": -290, "width": 260, "height": 60 },
+        "path": [
+          { "x": 0, "y": 60 },
+          { "x": 130, "y": 60 },
+          { "x": 130, "y": 0 },
+          { "x": 260, "y": 0 }
+        ],
+        "source": {
+          "direction": "Right",
+          "element": "66617b6e-5974-4509-9dda-f42bcc70b645"
+        },
+        "target": {
+          "direction": "Left",
+          "element": "4a0383a9-2a98-4bc2-aed3-b7239c727b02"
+        },
+        "isManuallyLayouted": false
+      },
+      "4fd00e0b-5dc0-4c86-801c-89ebbc5a4208": {
+        "id": "4fd00e0b-5dc0-4c86-801c-89ebbc5a4208",
+        "name": "",
+        "type": "ComponentInterfaceRequired",
+        "owner": null,
+        "bounds": { "x": -735, "y": -350, "width": 309, "height": 134 },
+        "path": [
+          { "x": 0, "y": 0 },
+          { "x": 0, "y": 120 },
+          { "x": 295, "y": 120 }
+        ],
+        "source": {
+          "direction": "Down",
+          "element": "9e908eae-41f7-49e8-8325-1721105a2700"
+        },
+        "target": {
+          "direction": "Left",
+          "element": "66617b6e-5974-4509-9dda-f42bcc70b645"
+        },
+        "isManuallyLayouted": false
+      },
+      "ea6e13cf-914c-4abd-b8b5-e85a9ef6fb3e": {
+        "id": "ea6e13cf-914c-4abd-b8b5-e85a9ef6fb3e",
+        "name": "",
+        "type": "ComponentInterfaceRequired",
+        "owner": null,
+        "bounds": { "x": -590, "y": -413, "width": 124, "height": 27 },
+        "path": [
+          { "x": 0, "y": 13 },
+          { "x": 110, "y": 13 }
+        ],
+        "source": {
+          "direction": "Right",
+          "element": "9e908eae-41f7-49e8-8325-1721105a2700"
+        },
+        "target": {
+          "direction": "Left",
+          "element": "d37482ec-f76d-4665-a31c-966b38159d80"
+        },
+        "isManuallyLayouted": false
+      },
+      "82508563-07d3-4d58-b5e7-b1d355228ffd": {
+        "id": "82508563-07d3-4d58-b5e7-b1d355228ffd",
+        "name": "",
+        "type": "ComponentInterfaceProvided",
+        "owner": null,
+        "bounds": { "x": -460, "y": -400, "width": 300, "height": 1 },
+        "path": [
+          { "x": 0, "y": 0 },
+          { "x": 300, "y": 0 }
+        ],
+        "source": {
+          "direction": "Right",
+          "element": "d37482ec-f76d-4665-a31c-966b38159d80"
+        },
+        "target": {
+          "direction": "Left",
+          "element": "4ab5a5f1-cf2b-4a86-b9c8-abbc89d7eec1"
+        },
+        "isManuallyLayouted": false
+      },
+      "b0822828-dc2a-4ab8-81a3-057916541285": {
+        "id": "b0822828-dc2a-4ab8-81a3-057916541285",
+        "name": "",
+        "type": "ComponentInterfaceProvided",
+        "owner": null,
+        "bounds": { "x": -260, "y": -200, "width": 100, "height": 45 },
+        "path": [
+          { "x": 0, "y": 0 },
+          { "x": 0, "y": 45 },
+          { "x": 100, "y": 45 }
+        ],
+        "source": {
+          "direction": "Down",
+          "element": "955d14bd-a5b4-44fa-86b3-73885e1f7095"
+        },
+        "target": {
+          "direction": "Upleft",
+          "element": "11796eaa-dd1f-4c0e-8ad1-1c4c772a91cd"
+        },
+        "isManuallyLayouted": false
+      },
+      "14305d09-87e1-440d-9ec8-4d6903396ed3": {
+        "id": "14305d09-87e1-440d-9ec8-4d6903396ed3",
+        "name": "",
+        "type": "ComponentInterfaceRequired",
+        "owner": null,
+        "bounds": { "x": -273, "y": -290, "width": 113, "height": 84 },
+        "path": [
+          { "x": 113, "y": 0 },
+          { "x": 13, "y": 0 },
+          { "x": 13, "y": 70 }
+        ],
+        "source": {
+          "direction": "Left",
+          "element": "4a0383a9-2a98-4bc2-aed3-b7239c727b02"
+        },
+        "target": {
+          "direction": "Up",
+          "element": "955d14bd-a5b4-44fa-86b3-73885e1f7095"
+        },
+        "isManuallyLayouted": false
+      },
+      "fd1d1aee-3545-4ca2-9097-466a921302ac": {
+        "id": "fd1d1aee-3545-4ca2-9097-466a921302ac",
+        "name": "",
+        "type": "ComponentInterfaceProvided",
+        "owner": null,
+        "bounds": { "x": -440, "y": -130, "width": 280, "height": 1 },
+        "path": [
+          { "x": 0, "y": 0 },
+          { "x": 280, "y": 0 }
+        ],
+        "source": {
+          "direction": "Right",
+          "element": "75f34cae-0947-4bf7-ba35-b5d3b12bfbdd"
+        },
+        "target": {
+          "direction": "Left",
+          "element": "11796eaa-dd1f-4c0e-8ad1-1c4c772a91cd"
+        },
+        "isManuallyLayouted": false
+      },
+      "a10b0ce5-1158-4682-a9ea-c9bebe60a440": {
+        "id": "a10b0ce5-1158-4682-a9ea-c9bebe60a440",
+        "name": "",
+        "type": "ComponentInterfaceRequired",
+        "owner": null,
+        "bounds": { "x": -590, "y": -143, "width": 144, "height": 93 },
+        "path": [
+          { "x": 0, "y": 93 },
+          { "x": 65, "y": 93 },
+          { "x": 65, "y": 13 },
+          { "x": 130, "y": 13 }
+        ],
+        "source": {
+          "direction": "Right",
+          "element": "8121c871-2cac-438c-91c1-19fb6ec9cf57"
+        },
+        "target": {
+          "direction": "Left",
+          "element": "75f34cae-0947-4bf7-ba35-b5d3b12bfbdd"
+        },
+        "isManuallyLayouted": false
+      },
+      "927101e1-31f5-4fda-ba40-5bf44d2d5f38": {
+        "id": "927101e1-31f5-4fda-ba40-5bf44d2d5f38",
+        "name": "",
+        "type": "ComponentInterfaceProvided",
+        "owner": null,
+        "bounds": { "x": -735, "y": -220, "width": 305, "height": 120 },
+        "path": [
+          { "x": 0, "y": 120 },
+          { "x": 0, "y": 60 },
+          { "x": 305, "y": 60 },
+          { "x": 305, "y": 0 }
+        ],
+        "source": {
+          "direction": "Up",
+          "element": "8121c871-2cac-438c-91c1-19fb6ec9cf57"
+        },
+        "target": {
+          "direction": "Down",
+          "element": "66617b6e-5974-4509-9dda-f42bcc70b645"
+        },
+        "isManuallyLayouted": false
+      },
+      "76e2ad37-39c7-4d2c-91cd-2d571abfd57f": {
+        "id": "76e2ad37-39c7-4d2c-91cd-2d571abfd57f",
+        "name": "",
+        "type": "ComponentInterfaceRequired",
+        "owner": null,
+        "bounds": { "x": -735, "y": 0, "width": 449, "height": 134 },
+        "path": [
+          { "x": 0, "y": 0 },
+          { "x": 0, "y": 120 },
+          { "x": 435, "y": 120 }
+        ],
+        "source": {
+          "direction": "Down",
+          "element": "8121c871-2cac-438c-91c1-19fb6ec9cf57"
+        },
+        "target": {
+          "direction": "Left",
+          "element": "01eba3b9-8cfa-4cd6-8b52-6992c6f9ea83"
+        },
+        "isManuallyLayouted": false
+      },
+      "9d39e73b-b45c-44b9-8657-0d8f9e8ff359": {
+        "id": "9d39e73b-b45c-44b9-8657-0d8f9e8ff359",
+        "name": "",
+        "type": "ComponentInterfaceRequired",
+        "owner": null,
+        "bounds": { "x": -590, "y": -50, "width": 120, "height": 80 },
+        "path": [
+          { "x": 0, "y": 0 },
+          { "x": 65.046875, "y": 0 },
+          { "x": 65.046875, "y": 70 },
+          { "x": 120, "y": 70 }
+        ],
+        "source": {
+          "direction": "Right",
+          "element": "8121c871-2cac-438c-91c1-19fb6ec9cf57"
+        },
+        "target": {
+          "direction": "Left",
+          "element": "67a7cd65-168f-4feb-b308-f830a198f793"
+        },
+        "isManuallyLayouted": true
+      },
+      "96aba2be-578b-4276-b5e3-d0a396b3caca": {
+        "id": "96aba2be-578b-4276-b5e3-d0a396b3caca",
+        "name": "",
+        "type": "ComponentInterfaceProvided",
+        "owner": null,
+        "bounds": { "x": -450, "y": 20, "width": 290, "height": 1 },
+        "path": [
+          { "x": 0, "y": 0 },
+          { "x": 290, "y": 0 }
+        ],
+        "source": {
+          "direction": "Right",
+          "element": "67a7cd65-168f-4feb-b308-f830a198f793"
+        },
+        "target": {
+          "direction": "Left",
+          "element": "1b737fc7-4cbd-47f6-86e3-694672587d9d"
+        },
+        "isManuallyLayouted": false
+      },
+      "61169b89-9cb3-4b7f-bdd0-1eb669cd82c8": {
+        "id": "61169b89-9cb3-4b7f-bdd0-1eb669cd82c8",
+        "name": "",
+        "type": "ComponentInterfaceRequired",
+        "owner": null,
+        "bounds": { "x": 130, "y": 20, "width": 104, "height": 94 },
+        "path": [
+          { "x": 0, "y": 0 },
+          { "x": 45, "y": 0 },
+          { "x": 45, "y": 80 },
+          { "x": 90, "y": 80 }
+        ],
+        "source": {
+          "direction": "Right",
+          "element": "1b737fc7-4cbd-47f6-86e3-694672587d9d"
+        },
+        "target": {
+          "direction": "Left",
+          "element": "2221b401-7430-4a1c-8248-66378bac791a"
+        },
+        "isManuallyLayouted": false
+      },
+      "db3ed6a1-4081-4410-85e7-dac2b629ac2b": {
+        "id": "db3ed6a1-4081-4410-85e7-dac2b629ac2b",
+        "name": "",
+        "type": "ComponentInterfaceProvided",
+        "owner": null,
+        "bounds": { "x": 240, "y": 100, "width": 140, "height": 1 },
+        "path": [
+          { "x": 0, "y": 0 },
+          { "x": 140, "y": 0 }
+        ],
+        "source": {
+          "direction": "Right",
+          "element": "2221b401-7430-4a1c-8248-66378bac791a"
+        },
+        "target": {
+          "direction": "Left",
+          "element": "eb21c56d-9ff0-40e2-8a39-af266051ec06"
+        },
+        "isManuallyLayouted": false
+      },
+      "45de19f9-2435-41bf-83d8-778fb5794c8b": {
+        "id": "45de19f9-2435-41bf-83d8-778fb5794c8b",
+        "name": "",
+        "type": "ComponentInterfaceProvided",
+        "owner": null,
+        "bounds": { "x": -290, "y": 45, "width": 130, "height": 65 },
+        "path": [
+          { "x": 0, "y": 65 },
+          { "x": 0, "y": 0 },
+          { "x": 130, "y": 0 }
+        ],
+        "source": {
+          "direction": "Up",
+          "element": "01eba3b9-8cfa-4cd6-8b52-6992c6f9ea83"
+        },
+        "target": {
+          "direction": "Downleft",
+          "element": "1b737fc7-4cbd-47f6-86e3-694672587d9d"
+        },
+        "isManuallyLayouted": false
+      },
+      "0a54cd96-3026-4d83-84b1-ac0aad8e5e58": {
+        "id": "0a54cd96-3026-4d83-84b1-ac0aad8e5e58",
+        "name": "",
+        "type": "ComponentInterfaceProvided",
+        "owner": null,
+        "bounds": { "x": 270, "y": -380, "width": 60, "height": 80 },
+        "path": [
+          { "x": 0, "y": 80 },
+          { "x": 0, "y": 0 },
+          { "x": 60, "y": 0 }
+        ],
+        "source": {
+          "direction": "Up",
+          "element": "24c8be2f-6e21-404b-87d0-13e95ba4b1bd"
+        },
+        "target": {
+          "direction": "Left",
+          "element": "0498ee79-26f0-4cdb-b2d8-54e92be365a1"
+        },
+        "isManuallyLayouted": false
+      },
+      "e718d022-515b-4ff9-b935-606916fee9d2": {
+        "id": "e718d022-515b-4ff9-b935-606916fee9d2",
+        "name": "",
+        "type": "ComponentInterfaceRequired",
+        "owner": null,
+        "bounds": { "x": 130, "y": -303, "width": 144, "height": 27 },
+        "path": [
+          { "x": 0, "y": 13 },
+          { "x": 130, "y": 13 }
+        ],
+        "source": {
+          "direction": "Right",
+          "element": "4a0383a9-2a98-4bc2-aed3-b7239c727b02"
+        },
+        "target": {
+          "direction": "Left",
+          "element": "24c8be2f-6e21-404b-87d0-13e95ba4b1bd"
+        },
+        "isManuallyLayouted": false
+      },
+      "af403be5-61a3-4f0e-807a-190f9f0b0892": {
+        "id": "af403be5-61a3-4f0e-807a-190f9f0b0892",
+        "name": "",
+        "type": "ComponentInterfaceRequired",
+        "owner": null,
+        "bounds": { "x": 130, "y": -293, "width": 154, "height": 163 },
+        "path": [
+          { "x": 0, "y": 163 },
+          { "x": 140, "y": 163 },
+          { "x": 140, "y": 13 }
+        ],
+        "source": {
+          "direction": "Right",
+          "element": "11796eaa-dd1f-4c0e-8ad1-1c4c772a91cd"
+        },
+        "target": {
+          "direction": "Down",
+          "element": "24c8be2f-6e21-404b-87d0-13e95ba4b1bd"
+        },
+        "isManuallyLayouted": false
+      },
+      "c8dee578-b696-4815-836b-de68da12eb05": {
+        "id": "c8dee578-b696-4815-836b-de68da12eb05",
+        "name": "",
+        "type": "ComponentInterfaceRequired",
+        "owner": null,
+        "bounds": { "x": -15, "y": -303, "width": 335, "height": 273 },
+        "path": [
+          { "x": 0, "y": 273 },
+          { "x": 0, "y": 233 },
+          { "x": 335, "y": 233 },
+          { "x": 335, "y": 13 },
+          { "x": 295, "y": 13 }
+        ],
+        "source": {
+          "direction": "Up",
+          "element": "1b737fc7-4cbd-47f6-86e3-694672587d9d"
+        },
+        "target": {
+          "direction": "Right",
+          "element": "24c8be2f-6e21-404b-87d0-13e95ba4b1bd"
+        },
+        "isManuallyLayouted": false
+      },
+      "02c1bde8-94e5-4d8c-829b-41abc4058a5a": {
+        "id": "02c1bde8-94e5-4d8c-829b-41abc4058a5a",
+        "name": "",
+        "type": "ComponentInterfaceRequired",
+        "owner": null,
+        "bounds": { "x": -293, "y": 107, "width": 673, "height": 27 },
+        "path": [
+          { "x": 673, "y": 18 },
+          { "x": 343, "y": 18 },
+          { "x": 343, "y": 13 },
+          { "x": 13, "y": 13 }
+        ],
+        "source": {
+          "direction": "Downleft",
+          "element": "eb21c56d-9ff0-40e2-8a39-af266051ec06"
+        },
+        "target": {
+          "direction": "Right",
+          "element": "01eba3b9-8cfa-4cd6-8b52-6992c6f9ea83"
+        },
+        "isManuallyLayouted": false
+      }
+    },
+    "assessments": {}
+  },
+  "lastUpdate": "2025-07-24T13:07:38.638Z"
+}

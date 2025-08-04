@@ -17,8 +17,6 @@ platform supports multiple programming languages including Java, Python, and C,
 enabling versatility for various computer science courses across different
 departments and partner universities.
 
-#TODO (READ OTHER PAPER FOR TEMPLATE)
-
 The exercise creation workflow in Artemis relies on a traditional edit-save
 paradigm. Instructors craft problem statements using a rich text editor and
 configure exercise parameters through form-based interfaces. For automated

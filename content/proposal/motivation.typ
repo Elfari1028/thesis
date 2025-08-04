@@ -16,7 +16,7 @@ instructors must create and maintain dozens of exercises each semester.
 Structured review capabilities enhance exercise quality and consistency. Studies
 in educational content development show that formalized peer review processes
 significantly improve content quality and academic performance #cite(<peerAssessmentImpact>).
-This structured feedback also improves overall content clarity . Tools for
+This structured feedback also improves overall content clarity. Tools for
 contextual feedback directly within the exercise editor facilitate precise
 communication about needed improvements. This capability benefits new teaching
 assistants who are developing their exercise design skills through targeted
@@ -36,6 +36,7 @@ Finally, robust versioning support would create a valuable knowledge repository
 that extends beyond individual courses and semesters. By maintaining a
 comprehensive history of how exercises evolve in response to student feedback
 and changing educational needs, institutions can build an increasingly refined
-library of educational resources. This historical perspective also enables
-data-driven insights into what makes an effective programming exercise,
-potentially informing both educational research and practice.
+library of educational resources #cite(<versionControlEducation>). This
+historical perspective also enables data-driven insights into what makes an
+effective programming exercise, potentially informing both educational research
+and practice.

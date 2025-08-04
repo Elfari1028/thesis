@@ -6,6 +6,7 @@ bruegge2004object:
     - Dutoit, Allen H
   date: 2009
   publisher: Prentice Hall
+
 artemisSystem:
   type: article
   title: "ArTEMiS: An Automatic Assessment Management System for Interactive Learning"
@@ -27,6 +28,7 @@ artemisSystem:
     parent:
       type: periodical
       title: SIGCSE '18
+
 realTimeCollaboration:
   type: chapter
   title: Synchronous and Asynchronous Collaborative Writing
@@ -56,6 +58,7 @@ realTimeCollaboration:
     publisher:
       name: Springer International Publishing
       location: Cham
+
 peerAssessmentImpact:
   type: article
   title: "The impact of peer assessment on academic performance: a meta-analysis of control group studies"
@@ -72,6 +75,7 @@ peerAssessmentImpact:
     publisher: Springer
     issue: 2
     volume: 32
+
 aiAssistedReview:
   type: article
   title: Explainable AI for Data-Driven Feedback and Intelligent Action Recommendations to Support Students Self-Regulation
@@ -93,6 +97,7 @@ aiAssistedReview:
   parent:
     type: periodical
     title: Frontiers in Artificial Intelligence
+
 humanAiCollaboration:
   type: article
   title: "A systematic review of AI-powered collaborative learning in higher education: Trends and outcomes from the last decade"
@@ -108,20 +113,30 @@ humanAiCollaboration:
     title: Social Sciences & Humanities Open
     publisher: Elsevier BV
     volume: 11
+
 versionControlEducation:
-  type: article
-  title: Distributed Version Control for Curricular Content Management
-  author:
-    - Mandala, Srikesh
-    - Gary, Kevin A.
-  date: 2013
-  page-range: 802-804
-  url: https://doi.org/10.1109/FIE.2013.6684936
+  type: chapter
+  title: Version Management in a Distributed Infrastructure for Open Educational Resources
+  author: Schroeder, Nadine
+  date: 2023
+  editor:
+    - Otto, Daniel
+    - Scharnberg, Gianna
+    - Kerres, Michael
+    - Zawacki-Richter, Olaf
+  page-range: 241-261
+  url: https://doi.org/10.1007/978-3-658-38703-7_13
   serial-number:
-    doi: 10.1109/FIE.2013.6684936
+    doi: 10.1007/978-3-658-38703-7_13
+    isbn: 978-3-658-38703-7
+  abstract: One concern of Open Educational Resources (OER) is to establish infrastructures, such as repositories, where learning materials can be uploaded and exchanged. Various initiatives all over the world are currently investigating technical developments for finding and sharing OER in higher education. In this context, the consolidation of individual solutions in a distributed infrastructure must be considered. When creating and editing content, modifications and adjustments can result in new versions of a resource and further developments of other users can lead to derivatives. Managing versions in terms of tracking changes and learning about new versions available is not only an issue for OER repository development, but also for interaction and discoverability in a distributed infrastructure. Therefore, version management can be considered as an approach to potentially improve the reuse and revision OER. This contribution discusses use cases of OER in the context of version management and presents approaches to managing educational material in a distributed infrastructure resulting in a concept of version management for OER.
   parent:
-    type: proceedings
-    title: 2013 IEEE Frontiers in Education Conference (FIE)
+    type: book
+    title: "Distributed Learning Ecosystems : Concepts, Resources, and Repositories"
+    publisher:
+      name: Springer Fachmedien Wiesbaden
+      location: Wiesbaden
+
 pyrisFramework:
   type: article
   title: "Iris: An AI-Driven Virtual Tutor for Computer Science Education"

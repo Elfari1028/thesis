@@ -26,7 +26,7 @@ refinement of exercises a high-risk activity. An instructor attempting to
 improve an exercise may inadvertently introduce errors without an easy way to
 revert to a stable, previous state. This is particularly problematic when
 changes are made to live exercises, as it can lead to confusion and unfair
-assessments for students #cite(<versionControlEducation>).
+assessments for students.
 
 Finally, the feedback and review process is unstructured and inefficient.
 Quality assurance relies on external communication channels like email or chat,

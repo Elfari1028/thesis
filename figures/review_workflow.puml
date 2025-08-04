@@ -1,30 +1,30 @@
 @startuml review_workflow
 
-title AI-Assisted Review Workflow
 skinparam monochrome true
 skinparam defaultFontSize 24
 skinparam shadowing false
 
-actor "Instructor" as Instructor
-participant "Exercise System" as System
+actor "Instructor/TA" as Instructor
+participant "Exercise Services" as ExerciseServices
 participant "AI Review Service" as AI
 
-Instructor -> System: Create/Update exercise
-System -> System: Save new version
-System -> AI: Trigger review
-AI -> System: Provide feedback on clarity,consistency, and errors
-System -> Instructor: Display feedback
-Instructor -> Instructor: Review AI suggestions
-
-
-
 loop Until exercise is finalized
-    Instructor -> System: Make further edits
-    System -> AI: Trigger new review
-    AI -> System: Provide updated feedback
-    System -> Instructor: Display updated feedback
-end
-
-
+    Instructor -> ExerciseServices: Update exercise
+    ExerciseServices -> ExerciseServices: Save new version
+    ExerciseServices -> AI: Trigger review
+    AI -> ExerciseServices: Create review and comments
+    ExerciseServices -> Instructor: Display review and comments
+    opt provide feedback on AI review
+        loop Until users finish providing feedback
+            Instructor -> ExerciseServices: Feedback on AI review
+            ExerciseServices -> AI: Request response
+            opt feedback applys to future reviews
+                AI -> AI: Memorize feedback
+            end
+            AI -> ExerciseServices: Provide response to feedback
+            ExerciseServices -> Instructor: Display updated review and comments
+        end 
+    end 
+end 
 
 @enduml
